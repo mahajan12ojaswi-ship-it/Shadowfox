@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ojaswi Mahajan | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>Ojaswi Mahajan</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <ul id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Hello, I'm Ojaswi Mahajan</h2>
+        <p>Web Developer | Programmer | Problem Solver</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+       Hi, I’m Ojaswi Mahajan — a creative tech enthusiast who loves turning ideas into interactive websites.
+I enjoy coding, learning new technologies, and solving real-world problems.
+Passionate about web development and cybersecurity, I’m always exploring and growing.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+        <div class="project">
+            <h3>Project One</h3>
+            <p>Responsive website built using HTML, CSS, JS.</p>
+        </div>
+        <div class="project">
+            <h3>Project Two</h3>
+            <p>Interactive web application.</p>
+        </div>
+       
+    </div>
+</section>
+ 
+<!-- Resume Section -->
+<section id="resume" class="card">
+    <h2><center>My Resume</center></h2>
+    <p>You can download my resume below:</p>
+    
+    <a href="resume.pdf" download class="btn">
+        Download Resume
+    </a>
+</section>
+
+
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form id="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Your Name. All Rights Reserved.</p>
+</footer>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
